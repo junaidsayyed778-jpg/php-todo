@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PHP + MongoDB To-Do</title>
     <style>
+
         body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; color: #333; }
         form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
         input { flex: 1; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; }
@@ -17,6 +18,7 @@
         .completed span { text-decoration: line-through; color: #888; }
         .actions button { background: transparent; color: #007bff; padding: 0.2rem 0.5rem; font-size: 0.9rem; }
         .actions button:hover { background: #f0f0f0; }
+        
     </style>
 </head>
 <body>
